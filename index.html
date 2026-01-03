@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Wassila ♥</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-light: #f9e4e8;
+            --pink-medium: #f5c6d3;
+            --pink-dark: #e8a4b5;
+            --nude: #e8d3c7;
+            --blush: #f3d7ca;
+            --gold: #d4af37;
+            --gold-light: #e8c96a;
+            --text-dark: #5a4a42;
+            --text-light: #8a736f;
+            --white: #fffdfc;
+            --shadow: rgba(149, 157, 165, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8a4b5' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--pink-light) 0%, var(--blush) 100%);
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px var(--shadow);
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d4af37' fill-opacity='0.07' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .name-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 2;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+            animation: fadeInDown 1.2s ease-out;
+        }
+
+        .name-title span {
+            color: var(--gold);
+            position: relative;
+        }
+
+        .name-title span::after {
+            content: "♥";
+            position: absolute;
+            top: -15px;
+            right: -25px;
+            font-size: 2rem;
+            color: var(--pink-dark);
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            animation: fadeInUp 1.2s ease-out 0.3s both;
+        }
+
+        /* Main Section */
+        .message-section {
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .message-container {
+            background-color: var(--white);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(232, 163, 181, 0.2);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .message-container:hover {
+            transform: translateY(-5px);
+        }
+
+        .message-container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 8px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--gold), var(--pink-dark));
+        }
+
+        .message-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .message-title::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+
+        .message-text {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            text-align: right;
+            direction: rtl;
+            color: var(--text-dark);
+            padding: 1.5rem;
+            background-color: rgba(249, 228, 232, 0.2);
+            border-radius: 15px;
+            border-right: 3px solid var(--gold-light);
+            font-weight: 400;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: var(--gold);
+            text-align: left;
+            margin-top: 2.5rem;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .signature::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 20px;
+            height: 2px;
+            background-color: var(--gold-light);
+        }
+
+        /* Photo Section */
+        .photo-section {
+            padding: 4rem 2rem;
+            background-color: var(--pink-light);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-section::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background-color: var(--pink-light);
+            clip-path: ellipse(50% 50% at 50% 0%);
+        }
+
+        .photo-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .photo-placeholder {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--blush) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 15px 35px rgba(232, 163, 181, 0.2);
+            border: 8px solid var(--white);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.5s ease;
+        }
+
+        .photo-placeholder:hover {
+            transform: scale(1.03);
+        }
+
+        .photo-placeholder::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.2' fill-rule='evenodd'%3E%3Ccircle cx='40' cy='40' r='30'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .photo-icon {
+            font-size: 5rem;
+            color: var(--white);
+            z-index: 2;
+            margin-bottom: 1rem;
+        }
+
+        .photo-text {
+            font-size: 1.4rem;
+            color: var(--white);
+            z-index: 2;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .love-button {
+            background: linear-gradient(to right, var(--gold), var(--gold-light));
+            color: white;
+            border: none;
+            padding: 1.2rem 3rem;
+            font-size: 1.5rem;
+            font-family: 'Dancing Script', cursive;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .love-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(212, 175, 55, 0.4);
+            letter-spacing: 1px;
+        }
+
+        .love-button:active {
+            transform: translateY(-2px);
+        }
+
+        .love-button::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, var(--gold-light), var(--gold));
+            z-index: -1;
+            transition: opacity 0.3s ease;
+            opacity: 0;
+            border-radius: 50px;
+        }
+
+        .love-button:hover::after {
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--nude);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            color: var(--text-light);
+            position: relative;
+        }
+
+        .footer-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .footer-heart {
+            color: var(--pink-dark);
+            font-size: 1.8rem;
+            margin: 0 5px;
+            animation: heartbeat 1.8s infinite;
+        }
+
+        .footer-text {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            border-top: 1px solid rgba(90, 74, 66, 0.1);
+            padding-top: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            5% { transform: scale(1.1); }
+            10% { transform: scale(1); }
+            15% { transform: scale(1.15); }
+            20% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.8); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .name-title {
+                font-size: 3rem;
+            }
+            
+            .quote {
+                font-size: 1.2rem;
+                padding: 0 1rem;
+            }
+            
+            .message-section {
+                padding: 3rem 1.5rem;
+            }
+            
+            .message-container {
+                padding: 2rem 1.5rem;
+            }
+            
+            .message-title {
+                font-size: 1.8rem;
+            }
+            
+            .message-text {
+                font-size: 1.2rem;
+                padding: 1.2rem;
+            }
+            
+            .photo-placeholder {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .love-button {
+                padding: 1rem 2.5rem;
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .name-title {
+                font-size: 2.5rem;
+            }
+            
+            .quote {
+                font-size: 1.1rem;
+            }
+            
+            .message-section {
+                padding: 2rem 1rem;
+            }
+            
+            .message-container {
+                padding: 1.5rem 1rem;
+            }
+            
+            .message-title {
+                font-size: 1.6rem;
+            }
+            
+            .message-text {
+                font-size: 1.1rem;
+                padding: 1rem;
+            }
+            
+            .photo-placeholder {
+                width: 220px;
+                height: 220px;
+            }
+            
+            .photo-icon {
+                font-size: 4rem;
+            }
+            
+            .love-button {
+                padding: 0.9rem 2rem;
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1 class="name-title">Pour <span>Wassila</span></h1>
+        <p class="quote">"L'amour ne se voit pas avec les yeux, mais avec le cœur." - William Shakespeare</p>
+    </header>
+
+    <!-- Main Message Section -->
+    <section class="message-section">
+        <div class="message-container">
+            <h2 class="message-title">رسالة من القلب ♥</h2>
+            <div class="message-text">
+                "واخا هاد الشي كامل و هاد المشاكيل لي كا نمر منها أنا وياها عاديين، و أنا كنبغيه، واخا قلت ليك إلا ما كنتيش كاتبغيني ما بقاوش ندويو."
+            </div>
+            <div class="signature">مع حبي ❤️</div>
+        </div>
+    </section>
+
+    <!-- Photo Section -->
+    <section class="photo-section">
+        <div class="photo-container">
+            <div class="photo-placeholder">
+                <i class="fas fa-heart photo-icon"></i>
+                <div class="photo-text">Wassila ♥</div>
+            </div>
+            <button class="love-button" id="loveButton">
+                <i class="fas fa-heart"></i> Kanbghik <i class="fas fa-heart"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                صنع بكل الحب <span class="footer-heart">♥</span> للإنسانة الجميلة
+            </div>
+            <div class="copyright">
+                © 2026 - كل الحقوق محفوظة | مخصص لوسيلة الغالية
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in elements on scroll
+        const fadeElements = document.querySelectorAll('.message-section, .photo-section');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = "1";
+                    element.style.transform = "translateY(0)";
+                }
+            });
+        };
+
+        // Set initial state for fade elements
+        fadeElements.forEach(element => {
+            element.style.opacity = "0";
+            element.style.transform = "translateY(20px)";
+            element.style.transition = "opacity 0.8s ease, transform 0.8s ease";
+        });
+
+        // Check on load and scroll
+        window.addEventListener('load', fadeInOnScroll);
+        window.addEventListener('scroll', fadeInOnScroll);
+
+        // Love button animation and interaction
+        const loveButton = document.getElementById('loveButton');
+        let clickCount = 0;
+        
+        loveButton.addEventListener('click', function() {
+            clickCount++;
+            
+            // Add animation class
+            this.classList.add('clicked');
+            
+            // Change button text after first click
+            if (clickCount === 1) {
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-heart"></i> Wakha 3mryti kola ♥ <i class="fas fa-heart"></i>';
+                }, 300);
+            }
+            
+            // Create floating hearts
+            for (let i = 0; i < 5; i++) {
+                createFloatingHeart();
+            }
+            
+            // Remove animation class after animation completes
+            setTimeout(() => {
+                this.classList.remove('clicked');
+            }, 1000);
+        });
+
+        // Create floating heart animation
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '♥';
+            heart.style.position = 'fixed';
+            heart.style.color = '#e8a4b5';
+            heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+            heart.style.left = Math.random() * window.innerWidth + 'px';
+            heart.style.top = window.innerHeight + 'px';
+            heart.style.pointerEvents = 'none';
+            heart.style.zIndex = '9999';
+            heart.style.opacity = '0.9';
+            
+            document.body.appendChild(heart);
+            
+            // Animation
+            const animation = heart.animate([
+                { transform: 'translateY(0) rotate(0deg)', opacity: 0.9 },
+                { transform: `translateY(-${Math.random() * 200 + 100}px) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+            ], {
+                duration: Math.random() * 2000 + 1500,
+                easing: 'cubic-bezier(0.215, 0.61, 0.355, 1)'
+            });
+            
+            // Remove heart after animation completes
+            animation.onfinish = () => {
+                document.body.removeChild(heart);
+            };
+        }
+
+        // Add glow effect to button periodically
+        setInterval(() => {
+            loveButton.style.animation = 'glow 2s ease-in-out';
+            setTimeout(() => {
+                loveButton.style.animation = '';
+            }, 2000);
+        }, 8000);
+
+        // Initial fade in for elements in view on load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Trigger initial fade in
+            setTimeout(fadeInOnScroll, 100);
+            
+            // Add some floating hearts on page load
+            setTimeout(() => {
+                for (let i = 0; i < 3; i++) {
+                    setTimeout(() => createFloatingHeart(), i * 300);
+                }
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
